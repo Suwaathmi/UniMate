@@ -1,0 +1,56 @@
+/* Admin Navbar */
+.admin-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  padding: 15px 0;
+}
+
+.admin-navbar .navbar-brand h2 {
+  color: white;
+}
+
+.admin-badge {
+  background: #e74c3c;
+  color: white;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-weight: 600;
+  margin-left: 8px;
+}
+
+.admin-navbar .navbar-link {
+  color: #ecf0f1;
+}
+
+.admin-navbar .navbar-link:hover,
+.admin-navbar .navbar-link.active {
+  color: #3498db;
+}
+
+.navbar-divider {
+  width: 1px;
+  height: 30px;
+  background: #7f8c8d;
+  margin: 0 15px;
+}
+
+.student-view {
+  color: #95a5a6 !important;
+  font-size: 14px;
+}
+
+.student-view:hover {
+  color: #ecf0f1 !important;
+}
+
+.admin-navbar .user-role {
+  font-size: 12px;
+  color: #95a5a6;
+  display: block;
+}
